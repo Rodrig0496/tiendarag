@@ -17,7 +17,7 @@ Aplicación de Retrieval-Augmented Generation (RAG) con Python, Gradio, Sentence
 
 **Space previsto:** https://huggingface.co/spaces/Rodrig0496/tiendarag
 
-El despliegue del Space requiere configurar `HF_TOKEN` en GitHub Actions. Consulta `docs/ENTREGA.md` para registrar las evidencias reales.
+El despliegue del Space requiere configurar `HF_TOKEN` en GitHub Actions y una cuenta habilitada para crear Spaces Docker. La API confirmó el 5 de diciembre de 2026 que Docker/Gradio en CPU requiere PRO; el intento de esta cuenta fue rechazado con HTTP 402. Consulta `docs/ENTREGA.md` para las evidencias reales.
 
 ## Arquitectura
 

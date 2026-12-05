@@ -40,4 +40,6 @@ La prueba terminó correctamente. El modelo no añadió referencias `[F1]` en es
 
 ## Despliegue público
 
-El repositorio `Rodrig0496/tiendarag` fue publicado como público mediante GitHub (commit inicial `9445ca5`). El despliegue remoto necesita que el propietario configure `HF_TOKEN`. Las pruebas locales no sustituyen un job `deploy` satisfactorio ni una consulta al Space público.
+El repositorio `Rodrig0496/tiendarag` fue publicado como público mediante GitHub (commit inicial `9445ca5`). El propietario configuró `HF_TOKEN` y se reejecutó el job `deploy` (intento 2). Hugging Face rechazó la creación del Space Docker con HTTP **402 Payment Required** e indicó que alojar Docker/Gradio sobre CPU requiere una suscripción PRO. El despliegue público todavía no está completado; el secreto sí está configurado.
+
+La [documentación vigente de Spaces](https://huggingface.co/docs/hub/spaces-overview) confirma que los Static Spaces siguen siendo gratuitos, mientras que crear Spaces Gradio/Docker sobre cómputo requiere un plan de pago. La alternativa estática supone ejecutar los modelos en el navegador y cambiar la implementación y el artículo; no equivale a desplegar este servidor Python tal cual.

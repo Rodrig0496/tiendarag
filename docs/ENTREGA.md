@@ -6,8 +6,8 @@ Completa esta tabla con evidencia real antes de enviar la tarea. Los enlaces pre
 | --- | --- | --- |
 | Aplicación RAG | `app.py`, `rag/core.py`, `rag/models.py`, `data/` | Implementada y probada con modelos reales y consulta desde la interfaz |
 | Repositorio público | https://github.com/Rodrig0496/tiendarag | Publicado; commit inicial `9445ca5` |
-| Automatización | https://github.com/Rodrig0496/tiendarag/actions/runs/47528236930 | Jobs `test` y `docker` correctos; despliegue pendiente de `HF_TOKEN` |
-| Proveedor público | https://huggingface.co/spaces/Rodrig0496/tiendarag | Por verificar despliegue |
+| Automatización | https://github.com/Rodrig0496/tiendarag/actions/runs/47528236930 | Jobs `test` y `docker` correctos; `HF_TOKEN` configurado; despliegue rechazado con HTTP 402 por requisito de PRO |
+| Proveedor público | https://huggingface.co/spaces/Rodrig0496/tiendarag | Pendiente: elegir hosting compatible con la cuenta |
 | Artículo individual | `docs/ARTICULO_DEVTO.md` | Redactado; publicación manual en Dev.to |
 | URL del artículo | Añadir URL después de publicar | Pendiente |
 

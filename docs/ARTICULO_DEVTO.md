@@ -11,6 +11,8 @@ En este tutorial construiremos **TiendaRAG**, un asistente que busca fragmentos 
 
 El código prepara también un despliegue automático: un cambio en `main` ejecuta pruebas, construye el contenedor y publica la aplicación en Hugging Face Spaces.
 
+**Requisito de alojamiento:** la versión Docker de este tutorial necesita una cuenta habilitada para crear Spaces con cómputo. La documentación vigente de Hugging Face indica que Docker y Gradio en CPU requieren PRO. En la preparación del proyecto, el despliegue fue rechazado con HTTP 402 por esta condición; todavía no hay una demo pública verificada. Los Static Spaces gratuitos requieren una implementación diferente, con inferencia en el navegador.
+
 ## Recursos del proyecto
 
 - Repositorio: [Rodrig0496/tiendarag](https://github.com/Rodrig0496/tiendarag).
