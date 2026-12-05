@@ -4,9 +4,9 @@ Completa esta tabla con evidencia real antes de enviar la tarea. Los enlaces pre
 
 | Requisito | Evidencia | Estado inicial |
 | --- | --- | --- |
-| Aplicación RAG | `app.py`, `rag/core.py`, `rag/models.py`, `data/` | Implementada; ver validación local |
-| Repositorio público | https://github.com/Rodrig0496/tiendarag | Repositorio público creado; comprobar el commit publicado |
-| Automatización | https://github.com/Rodrig0496/tiendarag/actions | Workflow creado; falta ejecución pública verificada |
+| Aplicación RAG | `app.py`, `rag/core.py`, `rag/models.py`, `data/` | Implementada y probada con modelos reales y consulta desde la interfaz |
+| Repositorio público | https://github.com/Rodrig0496/tiendarag | Publicado; commit inicial `9445ca5` |
+| Automatización | https://github.com/Rodrig0496/tiendarag/actions/runs/47528236930 | Jobs `test` y `docker` correctos; despliegue pendiente de `HF_TOKEN` |
 | Proveedor público | https://huggingface.co/spaces/Rodrig0496/tiendarag | Por verificar despliegue |
 | Artículo individual | `docs/ARTICULO_DEVTO.md` | Redactado; publicación manual en Dev.to |
 | URL del artículo | Añadir URL después de publicar | Pendiente |

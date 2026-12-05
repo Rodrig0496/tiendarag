@@ -10,6 +10,12 @@ Comprueban fragmentación y solapamiento, corpus vacío, filtros de formato, tra
 
 Dependencias instaladas en un entorno virtual de Python 3.11.9. `pip check`: sin dependencias incompatibles. La importación de `app` construye correctamente los componentes Gradio. La compilación de `app.py`, `rag/` y `scripts/` termina correctamente.
 
+El servidor local respondió correctamente a HTTP `/config`. Una consulta desde el navegador completó la recuperación y generación, presentó la respuesta de 15 días y mostró las tres filas de evidencia. La primera consulta de esa instancia, incluida la carga de los modelos desde la caché, informó 47.7 segundos. Es una medición puntual de esta máquina; no representa la latencia del Space ni una media de rendimiento.
+
+## CI público
+
+En [la ejecución inicial de GitHub Actions](https://github.com/Rodrig0496/tiendarag/actions/runs/47528236930), el job `test` pasó y el job `docker` construyó la imagen Linux, inició el contenedor y comprobó HTTP `/config` correctamente. La validación no incluyó inferencia remota con los modelos.
+
 ## Integración con los modelos reales
 
 Se ejecutó `scripts/smoke.py` con los pesos descargados de MiniLM multilingüe y Qwen2.5-0.5B-Instruct, en CPU. Corpus: **4 documentos, 11 fragmentos**.
@@ -34,4 +40,4 @@ La prueba terminó correctamente. El modelo no añadió referencias `[F1]` en es
 
 ## Despliegue público
 
-El repositorio `Rodrig0496/tiendarag` fue creado como público mediante GitHub. El despliegue remoto necesita que el propietario configure `HF_TOKEN`. Las pruebas locales no sustituyen una ejecución satisfactoria del workflow ni una consulta al Space público.
+El repositorio `Rodrig0496/tiendarag` fue publicado como público mediante GitHub (commit inicial `9445ca5`). El despliegue remoto necesita que el propietario configure `HF_TOKEN`. Las pruebas locales no sustituyen un job `deploy` satisfactorio ni una consulta al Space público.
